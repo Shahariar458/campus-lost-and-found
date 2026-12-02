@@ -20,6 +20,7 @@ std::string resolveDataFilePath() {
     if (std::filesystem::exists("data/reports.csv", ec)) {
         return "data/reports.csv";
     }
+    
     wchar_t exePath[MAX_PATH]{};
     const DWORD len = GetModuleFileNameW(nullptr, exePath, MAX_PATH);
     if (len > 0 && len < MAX_PATH) {

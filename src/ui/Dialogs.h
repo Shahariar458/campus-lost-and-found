@@ -9,6 +9,7 @@
 
 #include <string>
 
+
 namespace CampusLostFound::UI {
 
 enum class DetailsResult {
@@ -16,6 +17,7 @@ enum class DetailsResult {
     Modified,
     Deleted,
     FindMatchesForReport,
+    
     SubmitClaimForReport
 };
 

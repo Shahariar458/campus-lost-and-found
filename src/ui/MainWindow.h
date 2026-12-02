@@ -14,7 +14,8 @@
 #include <unordered_map>
 #include <vector>
 
-namespace CampusLostFound::UI {
+namespace CampusLostFound::UI
+ {
 
 enum class NavPage {
     Overview,

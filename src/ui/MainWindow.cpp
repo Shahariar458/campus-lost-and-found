@@ -9,6 +9,7 @@ namespace CampusLostFound::UI {
 namespace {
 
 constexpr int IDC_GLOBAL_SEARCH = 5001;
+
 constexpr int IDC_MATCH_COMBO = 5002;
 constexpr UINT_PTR TIMER_TOAST = 1;
 

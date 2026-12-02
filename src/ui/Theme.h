@@ -8,6 +8,7 @@
 #include <objidl.h>
 #include <gdiplus.h>
 
+
 #include <algorithm>
 #include <cmath>
 #include <string>

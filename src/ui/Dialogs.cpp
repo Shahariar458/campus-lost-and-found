@@ -1059,9 +1059,11 @@ LRESULT CALLBACK ClaimReviewProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lPar
             }
             if (id == IDC_CR_APPROVE) {
                 if (st->sys->approveNextClaim(st->statusMsg)) {
-                    st->sys->saveData();
+                    st->sys->saveData(); 
+
                     st->handled = true;
                 }
+
                 DestroyWindow(hwnd);
                 return 0;
             }
@@ -1070,6 +1072,7 @@ LRESULT CALLBACK ClaimReviewProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lPar
                     st->handled = true;
                 }
                 DestroyWindow(hwnd);
+                
                 return 0;
             }
             break;
